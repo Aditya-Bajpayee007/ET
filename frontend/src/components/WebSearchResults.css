@@ -1,0 +1,35 @@
+.summary-text {
+  white-space: pre-wrap; /* Preserve line breaks in the summary */
+}
+
+.web-search-results {
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.web-search-results h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.web-search-results ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.web-search-results li {
+  margin-bottom: 0.5rem;
+}
+
+.web-search-results a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.web-search-results a:hover {
+  text-decoration: underline;
+}

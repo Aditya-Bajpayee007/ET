@@ -1,0 +1,35 @@
+/* src/styles.css or src/fonts.css */
+@font-face {
+  font-family: "TT Firs Neue Trial Regular";
+  src: url("/TT Firs Neue Trial Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Firs Neue Trial Medium";
+  src: url("/TT Firs Neue Trial Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Firs Neue Trial DemiBold";
+  src: url("/TT Firs Neue Trial DemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Apply the fonts to your elements */
+body {
+  font-family: "TT Firs Neue Trial Regular", sans-serif;
+}
+
+h1,
+h2 {
+  font-family: "TT Firs Neue Trial DemiBold", sans-serif;
+}
+
+p.medium-text {
+  font-family: "TT Firs Neue Trial Medium", sans-serif;
+}

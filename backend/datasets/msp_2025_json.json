@@ -1,0 +1,145 @@
+{
+  "minimum_support_price_2025_26": {
+    "marketing_season": "2025-26",
+    "currency": "₹/quintal",
+    "last_updated": "28.05.2025",
+    "crops": {
+      "kharif_crops": [
+        {
+          "sr_no": 1,
+          "commodity": "Paddy (Common)",
+          "price": 2369
+        },
+        {
+          "sr_no": 1,
+          "commodity": "Paddy (Grade 'A')",
+          "price": 2389
+        },
+        {
+          "sr_no": 2,
+          "commodity": "Jowar (Hybrid)",
+          "price": 3699
+        },
+        {
+          "sr_no": 2,
+          "commodity": "Jowar (Maldandi)",
+          "price": 3749
+        },
+        {
+          "sr_no": 3,
+          "commodity": "Bajra",
+          "price": 2775
+        },
+        {
+          "sr_no": 4,
+          "commodity": "Ragi",
+          "price": 4886
+        },
+        {
+          "sr_no": 5,
+          "commodity": "Maize",
+          "price": 2400
+        },
+        {
+          "sr_no": 6,
+          "commodity": "Arhar",
+          "price": 8000
+        },
+        {
+          "sr_no": 7,
+          "commodity": "Moong",
+          "price": 8768
+        },
+        {
+          "sr_no": 8,
+          "commodity": "Urad",
+          "price": 7800
+        },
+        {
+          "sr_no": 9,
+          "commodity": "Cotton (Medium Staple)",
+          "price": 7710
+        },
+        {
+          "sr_no": 9,
+          "commodity": "Cotton (Long Staple)",
+          "price": 8110
+        },
+        {
+          "sr_no": 10,
+          "commodity": "Groundnut",
+          "price": 7263
+        },
+        {
+          "sr_no": 11,
+          "commodity": "Sunflower Seed",
+          "price": 7721
+        },
+        {
+          "sr_no": 12,
+          "commodity": "Soyabean Yellow",
+          "price": 5328
+        },
+        {
+          "sr_no": 13,
+          "commodity": "Sesamum",
+          "price": 9846
+        },
+        {
+          "sr_no": 14,
+          "commodity": "Nigerseed",
+          "price": 9537
+        }
+      ],
+      "rabi_crops": [
+        {
+          "sr_no": 15,
+          "commodity": "Wheat",
+          "price": 2425
+        },
+        {
+          "sr_no": 16,
+          "commodity": "Barley",
+          "price": 1980
+        },
+        {
+          "sr_no": 17,
+          "commodity": "Gram",
+          "price": 5650
+        },
+        {
+          "sr_no": 18,
+          "commodity": "Masur",
+          "price": 6700
+        },
+        {
+          "sr_no": 19,
+          "commodity": "Rapeseed & mustard",
+          "price": 5950
+        },
+        {
+          "sr_no": 20,
+          "commodity": "Safflower",
+          "price": 5940
+        }
+      ],
+      "commercial_crops": [
+        {
+          "sr_no": 21,
+          "commodity": "Jute",
+          "price": 5650
+        },
+        {
+          "sr_no": 22,
+          "commodity": "Copra (milling)",
+          "price": 11582
+        },
+        {
+          "sr_no": 22,
+          "commodity": "Copra (ball)",
+          "price": 12100
+        }
+      ]
+    }
+  }
+}

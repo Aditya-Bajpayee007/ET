@@ -1,0 +1,299 @@
+{
+  "government_agricultural_loans": {
+    "central_government_schemes": [
+      {
+        "loan_name": "Kisan Credit Card (KCC)",
+        "type": "Revolving Credit",
+        "maximum_amount": "No limit for individual farmers",
+        "interest_rate": "7% per annum (with 3% subvention for timely repayment - effective 4%)",
+        "tenure": "12 months (renewable)",
+        "purpose": "Crop cultivation, post-harvest expenses, maintenance of farm assets, consumption requirements",
+        "eligibility": "All farmers including tenant farmers, oral lessees, sharecroppers",
+        "implementing_agency": "All banks (Commercial, RRBs, Cooperative)",
+        "scheme_code": "KCC-2023"
+      },
+      {
+        "loan_name": "Modified Interest Subvention Scheme (MISS)",
+        "type": "Short-term Crop Loan",
+        "maximum_amount": "₹3 lakh",
+        "interest_rate": "7% per annum (4% with prompt repayment)",
+        "tenure": "12 months",
+        "purpose": "Crop cultivation and allied activities",
+        "eligibility": "All farmers practicing crop husbandry",
+        "implementing_agency": "All scheduled banks",
+        "scheme_code": "MISS-2018"
+      },
+      {
+        "loan_name": "Agriculture Infrastructure Fund (AIF)",
+        "type": "Medium to Long-term Infrastructure Loan",
+        "maximum_amount": "₹1 lakh crore (scheme-wide), ₹2 crore per project with guarantee",
+        "interest_rate": "MCLR + 3% interest subvention",
+        "tenure": "6-10 years",
+        "purpose": "Post-harvest infrastructure, community farming assets",
+        "eligibility": "Farmers, FPOs, SHGs, Startups, PACS, Cooperatives",
+        "implementing_agency": "Banks and financial institutions",
+        "scheme_code": "AIF-2020"
+      },
+      {
+        "loan_name": "PM KUSUM Scheme",
+        "type": "Solar Infrastructure Loan",
+        "maximum_amount": "Varies by component",
+        "interest_rate": "Concessional rates with central subsidy",
+        "tenure": "5-10 years",
+        "purpose": "Solar pumps, grid-connected solar plants, feederization",
+        "eligibility": "Individual farmers, groups of farmers, cooperatives, FPOs",
+        "implementing_agency": "Banks through State Implementing Agencies",
+        "scheme_code": "PM-KUSUM-2019"
+      },
+      {
+        "loan_name": "Micro Irrigation Fund (MIF)",
+        "type": "Infrastructure Development Loan",
+        "maximum_amount": "₹10,000 crore (corpus)",
+        "interest_rate": "3% lower than NABARD's cost of funds",
+        "tenure": "Variable",
+        "purpose": "Micro irrigation infrastructure development",
+        "eligibility": "State governments",
+        "implementing_agency": "NABARD",
+        "scheme_code": "MIF-2018"
+      }
+    ],
+    "priority_sector_lending_categories": [
+      {
+        "loan_name": "Farm Credit - Individual Farmers",
+        "type": "Direct Agricultural Credit",
+        "maximum_amount": "No limit",
+        "interest_rate": "As per bank's policy (typically 7-12%)",
+        "tenure": "Short-term: 12-18 months, Long-term: up to 20 years",
+        "purpose": "Crop loans, agricultural machinery, land purchase, allied activities",
+        "eligibility": "Individual farmers, SHGs, JLGs",
+        "implementing_agency": "All scheduled commercial banks",
+        "rbi_classification": "Direct Finance"
+      },
+      {
+        "loan_name": "Farm Credit - Corporate/FPO",
+        "type": "Direct Agricultural Credit",
+        "maximum_amount": "₹4 crore per borrowing entity",
+        "interest_rate": "As per bank's policy",
+        "tenure": "Variable based on purpose",
+        "purpose": "Large-scale farming operations, FPO activities",
+        "eligibility": "FPOs, corporates, partnership firms, cooperatives",
+        "implementing_agency": "All scheduled commercial banks",
+        "rbi_classification": "Direct Finance"
+      },
+      {
+        "loan_name": "Agriculture Infrastructure Loans",
+        "type": "Infrastructure Development",
+        "maximum_amount": "₹100 crore per borrower",
+        "interest_rate": "As per bank's policy",
+        "tenure": "5-15 years",
+        "purpose": "Warehouses, cold storage, processing units, soil conservation",
+        "eligibility": "Farmers, entrepreneurs, corporates",
+        "implementing_agency": "All scheduled commercial banks",
+        "rbi_classification": "Agriculture Infrastructure"
+      },
+      {
+        "loan_name": "Ancillary Activities Loans",
+        "type": "Allied Services",
+        "maximum_amount": "₹50 crore for startups, ₹100 crore for food processing",
+        "interest_rate": "As per bank's policy",
+        "tenure": "Variable",
+        "purpose": "Agri-clinics, custom service units, food processing",
+        "eligibility": "Individuals, institutions, startups",
+        "implementing_agency": "All scheduled commercial banks",
+        "rbi_classification": "Ancillary Activities"
+      }
+    ],
+    "bank_specific_schemes": [
+      {
+        "loan_name": "SBI Kisan Credit Card",
+        "bank": "State Bank of India",
+        "maximum_amount": "Based on operational landholding and cropping pattern",
+        "interest_rate": "7% (4% with interest subvention)",
+        "processing_fee": "Nil for loans up to ₹3 lakh",
+        "special_features": "Overdraft facility, insurance coverage"
+      },
+      {
+        "loan_name": "ICICI Bank Kisan Credit Card",
+        "bank": "ICICI Bank",
+        "maximum_amount": "Based on cultivation needs",
+        "interest_rate": "Starting from 7%",
+        "processing_fee": "Up to 1% of loan amount",
+        "special_features": "RuPay Kisan Card, accident insurance"
+      },
+      {
+        "loan_name": "BOI Star Farmer Producer Organisations Scheme",
+        "bank": "Bank of India",
+        "maximum_amount": "₹300 crore",
+        "interest_rate": "Competitive rates",
+        "purpose": "Financing to FPOs/FPCs",
+        "special_features": "Collateral-free loans up to certain limits"
+      },
+      {
+        "loan_name": "Canara Bank Agriculture Term Loan",
+        "bank": "Canara Bank",
+        "maximum_amount": "Based on project cost",
+        "interest_rate": "Linked to MCLR",
+        "tenure": "Up to 15 years",
+        "purpose": "Farm mechanization, irrigation, allied activities"
+      }
+    ],
+    "nabard_schemes": [
+      {
+        "loan_name": "Rural Infrastructure Development Fund (RIDF)",
+        "type": "Infrastructure Development",
+        "maximum_amount": "As per project requirement",
+        "interest_rate": "Concessional rates",
+        "tenure": "10-20 years",
+        "purpose": "Rural infrastructure development",
+        "implementing_agency": "NABARD through State Governments"
+      },
+      {
+        "loan_name": "Warehouse Infrastructure Fund",
+        "type": "Storage Infrastructure",
+        "maximum_amount": "Based on project cost",
+        "interest_rate": "Competitive rates",
+        "tenure": "7-10 years",
+        "purpose": "Warehouse and storage facility creation",
+        "implementing_agency": "NABARD"
+      }
+    ],
+    "cooperative_sector_loans": [
+      {
+        "loan_name": "PACS Loans",
+        "type": "Primary Agricultural Credit",
+        "maximum_amount": "Variable by state",
+        "interest_rate": "7-12% (varies by state)",
+        "tenure": "6-18 months",
+        "purpose": "Short-term crop loans",
+        "implementing_agency": "Primary Agricultural Credit Societies"
+      },
+      {
+        "loan_name": "District Central Cooperative Bank Loans",
+        "type": "Medium and Long-term Loans",
+        "maximum_amount": "Variable",
+        "interest_rate": "8-14%",
+        "tenure": "3-15 years",
+        "purpose": "Agricultural development, farm mechanization",
+        "implementing_agency": "District Central Cooperative Banks"
+      }
+    ],
+    "special_category_loans": [
+      {
+        "loan_name": "Loans to Distressed Farmers",
+        "type": "Rehabilitation Loan",
+        "maximum_amount": "Based on requirement",
+        "interest_rate": "Concessional rates",
+        "tenure": "Flexible",
+        "purpose": "Debt relief for farmers indebted to non-institutional lenders",
+        "eligibility": "Farmers with existing debt to moneylenders"
+      },
+      {
+        "loan_name": "Land Purchase Loans for Small & Marginal Farmers",
+        "type": "Term Loan",
+        "maximum_amount": "80-85% of land value",
+        "interest_rate": "Competitive rates",
+        "tenure": "10-20 years",
+        "purpose": "Purchase of agricultural land",
+        "eligibility": "Small and marginal farmers"
+      },
+      {
+        "loan_name": "Warehouse Receipt Loans",
+        "type": "Post-harvest Finance",
+        "maximum_amount": "₹90 lakh (eNWR), ₹60 lakh (other receipts)",
+        "interest_rate": "Competitive rates",
+        "tenure": "Up to 12 months",
+        "purpose": "Loans against stored agricultural produce",
+        "eligibility": "Farmers with warehouse receipts"
+      }
+    ],
+    "allied_activity_loans": [
+      {
+        "loan_name": "Dairy Development Loans",
+        "type": "Allied Activity Finance",
+        "maximum_amount": "Based on project cost",
+        "interest_rate": "7-12%",
+        "tenure": "5-10 years",
+        "purpose": "Dairy farming, milk processing equipment"
+      },
+      {
+        "loan_name": "Poultry Farming Loans",
+        "type": "Allied Activity Finance",
+        "maximum_amount": "Based on project cost",
+        "interest_rate": "8-14%",
+        "tenure": "3-7 years",
+        "purpose": "Poultry farm establishment, equipment purchase"
+      },
+      {
+        "loan_name": "Fisheries Development Loans",
+        "type": "Allied Activity Finance",
+        "maximum_amount": "Based on project cost",
+        "interest_rate": "8-12%",
+        "tenure": "5-10 years",
+        "purpose": "Fish farming, aquaculture development"
+      },
+      {
+        "loan_name": "Horticulture Development Loans",
+        "type": "Plantation Finance",
+        "maximum_amount": "Based on area and crop",
+        "interest_rate": "7-12%",
+        "tenure": "5-15 years (with moratorium)",
+        "purpose": "Fruit orchards, vegetable cultivation, flower farming"
+      }
+    ],
+    "technology_and_innovation_loans": [
+      {
+        "loan_name": "Solar Pump Loans",
+        "type": "Green Technology",
+        "maximum_amount": "80-90% of pump cost",
+        "interest_rate": "Concessional rates with subsidy",
+        "tenure": "5-7 years",
+        "purpose": "Installation of solar-powered irrigation pumps"
+      },
+      {
+        "loan_name": "Farm Mechanization Loans",
+        "type": "Equipment Finance",
+        "maximum_amount": "85-90% of equipment cost",
+        "interest_rate": "8-14%",
+        "tenure": "3-7 years",
+        "purpose": "Tractors, harvesters, tillers, other farm machinery"
+      },
+      {
+        "loan_name": "Drip/Sprinkler Irrigation Loans",
+        "type": "Water Conservation",
+        "maximum_amount": "Based on area coverage",
+        "interest_rate": "Concessional rates",
+        "tenure": "5-10 years",
+        "purpose": "Modern irrigation system installation"
+      }
+    ]
+  },
+  "loan_statistics": {
+    "total_agricultural_credit_2023_24": "₹20.55 lakh crore (target)",
+    "kcc_issued": "46.54 crore cards",
+    "beneficiaries_covered": "Over 7 crore farmers",
+    "interest_subvention_amount": "₹15,000 crore annually (approximate)"
+  },
+  "key_features": {
+    "interest_subvention": "3% subvention for prompt repayment",
+    "insurance_coverage": "Personal accident insurance with KCC",
+    "processing_fees": "Minimal or nil for loans up to ₹3 lakh",
+    "collateral": "Not required for loans up to ₹1.6 lakh",
+    "documentation": "Simplified for small farmers"
+  },
+  "metadata": {
+    "data_sources": [
+      "Reserve Bank of India Master Circulars on Priority Sector Lending",
+      "Ministry of Agriculture & Farmers Welfare Schemes",
+      "NABARD Guidelines and Schemes",
+      "Individual Bank Scheme Documents",
+      "Budget Allocations 2024-25"
+    ],
+    "last_updated": "August 24, 2025",
+    "notes": [
+      "Interest rates are indicative and may vary by bank and prevailing RBI policies",
+      "Maximum amounts may change based on government notifications",
+      "Eligibility criteria may have additional conditions specific to each scheme",
+      "This list includes major central government schemes and may not cover all state-specific variations"
+    ]
+  }
+}

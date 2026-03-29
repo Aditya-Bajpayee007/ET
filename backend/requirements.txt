@@ -1,0 +1,64 @@
+# For Twilio voice and SMS integration
+twilio
+fastapi
+uvicorn
+python-jose[cryptography]
+pydantic
+PyJWT
+# Core package for Google's Generative AI
+# requirements.txt
+
+# --- Core AI & Agent Framework ---
+# For direct calls to the Gemini API
+google-generativeai
+# The main framework for building agents and chains
+langchain
+langchain-community
+langchain-huggingface
+# The specific LangChain integration for Google's Gemini models
+langchain-google-genai
+# For creating text embeddings for semantic search
+sentence-transformers
+numpy
+pandas
+google
+
+# For FastAPI
+# PyTorch is a core dependency for sentence-transformers
+torch
+
+# --- Data & Database ---
+# The vector database for storing document embeddings (RAG)
+chromadb
+faiss-cpu
+# For loading and parsing PDF documents
+pypdf
+# For numerical operations, especially with embeddings
+numpy
+
+# --- Web, API, & User Interface ---
+# For creating a simple, interactive web UI
+streamlit
+# For building high-performance API endpoints (e.g., for SMS webhooks)
+fastapi
+# The server needed to run a FastAPI application
+uvicorn
+Jinja2
+python-multipart
+
+# For password hashing
+passlib==1.7.4
+bcrypt==3.2.0
+# A standard library for making synchronous HTTP requests
+requests
+# A library for making asynchronous HTTP requests
+aiohttp
+
+# --- Utilities ---
+# For loading environment variables from a .env file
+python-dotenv
+# For scheduling background tasks like the proactive alerter
+APScheduler
+langgraph
+google-search-results
+

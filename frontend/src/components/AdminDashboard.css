@@ -1,0 +1,89 @@
+.admin-dashboard {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  font-family: "TT Firs Neue Trial Regular", Arial, sans-serif;
+}
+.admin-dashboard h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2.2rem;
+  color: #1a202c;
+}
+.admin-dashboard section {
+  margin-bottom: 2rem;
+}
+.admin-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+.admin-dashboard th,
+.admin-dashboard td {
+  border: 1px solid #e2e8f0;
+  padding: 0.6rem 1rem;
+  text-align: left;
+}
+.admin-dashboard th {
+  background: #f7fafc;
+  color: #2d3748;
+}
+.admin-dashboard tr:nth-child(even) {
+  background: #f9f9f9;
+}
+.admin-dashboard button {
+  background: #e53e3e;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.admin-dashboard button:hover {
+  background: #c53030;
+}
+.admin-dashboard .admin-dashboard {
+  min-height: calc(100vh - 64px);
+  background-color: #f9fafb;
+}
+
+.admin-dashboard table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.admin-dashboard th {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.admin-dashboard tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-dashboard button {
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
+
+.admin-dashboard button:focus {
+  outline: 2px solid #22c55e;
+  outline-offset: 2px;
+}
+
+/* Animation for the loading spinner */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}

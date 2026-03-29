@@ -1,0 +1,553 @@
+{
+  "document_info": {
+    "title": "Schemes for Welfare of Farmers",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "date_published": "02 FEB 2024",
+    "published_by": "PIB Delhi",
+    "release_id": "2002012"
+  },
+  "schemes": {
+    "central_sector_schemes": [
+      {
+        "id": 1,
+        "name": "Pradhan Mantri Kisan Samman Nidhi",
+        "abbreviation": "PM-KISAN",
+        "launch_date": "24th February 2019",
+        "purpose": "To supplement financial needs of land holding farmers, subject to exclusions",
+        "benefits": {
+          "financial_benefit": "Rs. 6000/- per year",
+          "installments": "Three equal four-monthly installments",
+          "transfer_mode": "Direct Benefit Transfer (DBT)"
+        },
+        "achievements": {
+          "total_transferred": "Rs. 2.81 lakh crores",
+          "beneficiaries": "More than 11 crores farmers"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Pradhan Mantri Kisan MaanDhan Yojana",
+        "abbreviation": "PM-KMY",
+        "launch_date": "12th September 2019",
+        "purpose": "To provide security to the most vulnerable farmer families",
+        "scheme_type": "Contributory scheme",
+        "eligibility": {
+          "age_group": "18 to 40 years",
+          "contribution": "Rs. 55 to Rs. 200 per month till age 60",
+          "target": "Small and marginal farmers (SMFs)"
+        },
+        "benefits": {
+          "pension": "Rs. 3,000 monthly pension after 60 years",
+          "government_contribution": "Equal to farmer contribution"
+        },
+        "implementation": {
+          "pension_fund_manager": "Life Insurance Corporation (LIC)",
+          "registration_through": "CSC and State Govts"
+        },
+        "achievements": {
+          "enrolled_farmers": "23.38 lakh farmers"
+        }
+      },
+      {
+        "id": 3,
+        "name": "Pradhan Mantri Fasal Bima Yojana",
+        "abbreviation": "PMFBY",
+        "launch_date": "2016",
+        "purpose": "To provide simple and affordable crop insurance product to ensure comprehensive risk cover for crops against all non-preventable natural risks from pre-sowing to post-harvest",
+        "scheme_type": "Demand driven",
+        "eligibility": "Available for all farmers",
+        "achievements": {
+          "insured_applications": "5549.40 lakh farmer applications since 2016-17",
+          "claim_amount": "Rs 150589.10 crore paid as claim"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Modified Interest Subvention Scheme",
+        "abbreviation": "MISS",
+        "purpose": "Provides concessional short term agri-loans to farmers practicing crop husbandry and other allied activities like animal husbandry, dairying and fisheries",
+        "benefits": {
+          "loan_limit": "Up to Rs.3.00 lakh",
+          "interest_rate": "7% per annum for one year",
+          "additional_subvention": "3% for prompt repayment",
+          "effective_rate": "4% per annum"
+        },
+        "additional_benefits": "Post-harvest loans against Negotiable Warehouse Receipts (NWRs) for 6 months to small and marginal farmers with KCCs",
+        "achievements": {
+          "kcc_applications": "465.42 lakh new KCC applications sanctioned",
+          "credit_limit": "Rs. 5,69,974 crore sanctioned credit limit"
+        }
+      },
+      {
+        "id": 5,
+        "name": "Agriculture Infrastructure Fund",
+        "abbreviation": "AIF",
+        "launch_package": "Aatmanirbhar Bharat Package",
+        "purpose": "To address existing infrastructure gaps and mobilize investment in agriculture infrastructure",
+        "fund_details": {
+          "total_fund": "Rs. 1 lakh crore",
+          "disbursement_period": "FY 2020-21 to FY2025-26",
+          "support_duration": "FY2020-21 to FY2032-33",
+          "interest_subvention": "3% per annum",
+          "credit_guarantee": "Under CGTMSE for loans up to Rs. 2 Crores"
+        },
+        "eligible_beneficiaries": [
+          "Farmers",
+          "Agri-entrepreneurs",
+          "Start-ups",
+          "Primary Agricultural Credit Societies (PACS)",
+          "Marketing Cooperative Societies",
+          "Farmer Producers Organizations(FPOs)",
+          "Self Help Group (SHG)",
+          "Joint Liability Groups (JLG)",
+          "Multipurpose Cooperative Societies",
+          "Central/State agency or Local Body sponsored Public Private Partnership Projects",
+          "State Agencies",
+          "Agricultural Produce Market Committees (Mandis)",
+          "National & State Federations of Cooperatives",
+          "Federations of FPOs",
+          "Federations of Self Help Groups (SHGs)"
+        ],
+        "achievements": {
+          "sanctioned_amount": "Rs.33.209 Crores",
+          "projects": "44,912 projects",
+          "scheme_benefits_coverage": "Rs 25,504 Crores",
+          "investment_mobilized": "Rs 56.471 Crores"
+        }
+      },
+      {
+        "id": 6,
+        "name": "Formation & Promotion of new 10,000 FPOs",
+        "launch_year": "2020",
+        "scheme_type": "Central Sector Scheme (CSS)",
+        "budget": "Rs.6865 crores",
+        "implementation": "Through Implementing Agencies (IAs) and Cluster Based Business Organizations (CBBOs)",
+        "support_duration": "5 years professional handholding support",
+        "benefits": {
+          "financial_assistance": "Up to Rs 18.00 lakh per FPO for 3 years",
+          "equity_grant": "Up to Rs. 2,000 per farmer member with limit of Rs. 15.00 lakh per FPO",
+          "credit_guarantee": "Up to Rs. 2 crore project loan per FPO"
+        },
+        "additional_features": [
+          "Training and skill development provisions",
+          "Onboarding on National Agriculture Market (e-NAM) platform"
+        ],
+        "achievements": {
+          "registered_fpos": "7,774 FPOs registered as on 31.12.2023"
+        }
+      },
+      {
+        "id": 7,
+        "name": "National Beekeeping and Honey Mission",
+        "abbreviation": "NBHM",
+        "launch_year": "2020",
+        "launch_package": "Atma Nirbhar Bharat Abhiyan",
+        "goal": "Sweet Revolution",
+        "purpose": "Overall promotion and development of scientific beekeeping",
+        "achievements": [
+          "Honeybees/beekeeping approved as 5th Input for Agriculture",
+          "4 World Class State of the Art Honey Testing Labs sanctioned",
+          "35 Mini Honey Testing Labs sanctioned",
+          "Madhukranti portal launched for online registration",
+          "23 lakhs bee colonies registered on Portal",
+          "100 Honey FPOs targeted under 10,000 FPOs scheme",
+          "88 FPOs registered by NAFED, NDDB & TRIFED",
+          "25 States/UTs covered under NBHM",
+          "160 Projects sanctioned worth Rs. 202.00 crores"
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Market Intervention Scheme and Price Support Scheme",
+        "abbreviation": "MIS-PSS",
+        "purpose": "To protect growers from distress sale during bumper crop periods when prices fall below economic levels",
+        "components": {
+          "pss": "Procurement of pulses, oilseeds and copra",
+          "mis": "Procurement of perishable agricultural and horticultural commodities not covered under PSS"
+        }
+      },
+      {
+        "id": 9,
+        "name": "Namo Drone Didi",
+        "approval_year": "Recently approved",
+        "duration": "2024-25 to 2025-26",
+        "budget": "Rs. 1261 Crores",
+        "target": "15000 selected Women Self Help Group (SHGs)",
+        "purpose": "Providing drones for rental services to farmers for agriculture applications",
+        "benefits": {
+          "financial_assistance": "80% of cost up to maximum Rs. 8.0 Lakhs",
+          "loan_facility": "Balance amount through National Agriculture Infra Financing Facility (AIF)",
+          "interest_subvention": "3% on AIF loan",
+          "income_potential": "At least Rs. 1.0 lakh per annum additional income"
+        }
+      }
+    ],
+    "centrally_sponsored_schemes": {
+      "rashtriya_krishi_vikas_yojana": [
+        {
+          "id": 10,
+          "name": "Rastriya Krishi Vikas Yojana - Detailed Project Report based schemes",
+          "abbreviation": "RKVY-DPR",
+          "focus": "Creation of pre & post-harvest infrastructure in agriculture and allied sectors",
+          "features": [
+            "Flexibility and autonomy to states",
+            "Local farmers' needs and priorities based implementation",
+            "Bouquet of activities in agriculture and allied sectors"
+          ],
+          "startup_program": {
+            "selected_startups": "1524 Start-ups since 2019-20",
+            "grants_released": "Rs. 106.25 crore"
+          }
+        },
+        {
+          "id": 11,
+          "name": "Soil Health Card",
+          "abbreviation": "SHC",
+          "purpose": "Provides information to farmers on nutrient status of their soil with recommendations for appropriate nutrient dosage",
+          "system": "Decentralized soil testing system",
+          "target": "5 Crore Soil Samples across the country during 2023-24 to 2025-26"
+        },
+        {
+          "id": 12,
+          "name": "Rainfed Area Development",
+          "abbreviation": "RAD",
+          "implementation_since": "2014-15",
+          "approach": "Area based approach in cluster mode for promoting Integrated Farming System (IFS)",
+          "focus": [
+            "Multi-cropping",
+            "Rotational cropping",
+            "Inter-cropping",
+            "Mixed cropping practices with allied activities"
+          ],
+          "achievements": {
+            "amount_released": "Rs. 1673.58 crores",
+            "area_covered": "7.13 lakh hectare from 2014-15 to date"
+          }
+        },
+        {
+          "id": 13,
+          "name": "Per Drop More Crop",
+          "abbreviation": "PDMC",
+          "launch_year": "2015-16",
+          "purpose": "Increase water use efficiency through Micro Irrigation technologies (drip and sprinkler irrigation systems)",
+          "benefits": [
+            "Water saving",
+            "Reduced fertilizer usage through fertigation",
+            "Reduced labour expenses",
+            "Overall income enhancement"
+          ],
+          "other_interventions_limit": {
+            "north_east_himalayan_states": "Up to 40%",
+            "other_states": "Up to 20%"
+          },
+          "achievements": {
+            "area_covered": "78 lakh hectare from 2015-16 to 2022-23"
+          }
+        },
+        {
+          "id": 14,
+          "name": "Micro Irrigation Fund",
+          "abbreviation": "MIF",
+          "initial_corpus": "Rs 5000 crore with NABARD",
+          "updated_corpus": "Rs.10000 crores (Budget 2021-22)",
+          "interest_rate": "3% lower than NABARD's market cost",
+          "achievements": {
+            "approved_projects": "Rs 4710.96 crore",
+            "disbursed_loans": "Rs.2812.24 crore to States of Andhra Pradesh, Tamil Nadu, Gujarat, Punjab, Haryana and Rajasthan"
+          },
+          "status": "Now merged with PDMC"
+        },
+        {
+          "id": 15,
+          "name": "Paramparagat Krishi Vikas Yojana",
+          "abbreviation": "PKVY",
+          "purpose": "Increase soil fertility and production of healthy food through organic practices without agro-chemicals",
+          "implementation": {
+            "mode": "Cluster mode",
+            "unit_cluster_size": "20 hectares",
+            "minimum_farmers": "20 farmers per group",
+            "maximum_benefit": "2 ha per farmer",
+            "large_cluster": "25 clusters = 500 ha area"
+          },
+          "assistance": "Rs. 31,500 per ha to states (Rs. 15,000 direct to farmer through DBT)"
+        },
+        {
+          "id": 16,
+          "name": "Sub-Mission on Agriculture Mechanization",
+          "abbreviation": "SMAM",
+          "implementation_since": "April 2014",
+          "objectives": [
+            "Increasing reach of farm mechanization to small and marginal farmers",
+            "Promoting Custom Hiring Centres",
+            "Creating hi-tech & high value farm equipment hubs",
+            "Creating awareness through demonstration and capacity building",
+            "Performance testing and certification"
+          ],
+          "achievements": {
+            "amount_released": "Rs. 6748.78 Crore to State Governments",
+            "machinery_distributed": "More than 15,75,719 agricultural machinery & equipment",
+            "custom_hiring_centres": "23472 nos",
+            "hi_tech_hubs": "504 nos",
+            "farm_machinery_banks": "20597 nos"
+          },
+          "drone_technology": {
+            "sop_released": "20.04.2023",
+            "amount_released": "Rs. 138.82 crores",
+            "demonstration_drones": "317 Drones for 79070 hectares",
+            "subsidized_drones": "461 drones to farmers",
+            "rental_drones": "1595 drones to CHCs"
+          }
+        },
+        {
+          "id": 17,
+          "name": "Crop Residue Management",
+          "implementation_since": "2018-19",
+          "states_covered": [
+            "Punjab",
+            "Haryana",
+            "Uttar Pradesh",
+            "NCT of Delhi"
+          ],
+          "objectives": [
+            "Protecting environment from air pollution",
+            "Preventing loss of nutrients and soil micro-organisms",
+            "Promoting in-situ management of crop residue"
+          ],
+          "achievements": {
+            "amount_released": "Rs. 3333.17 crore",
+            "machinery_distributed": "More than 2,95,845 CRM machinery"
+          },
+          "status": "Now merged with SMAM"
+        },
+        {
+          "id": 18,
+          "name": "Agro-forestry",
+          "basis": "National Agro-forestry Policy 2014",
+          "purpose": "Promote plantation on farmlands",
+          "focus": [
+            "Quality Planting Materials (QPM)",
+            "Certification",
+            "Improving livelihood of farmers"
+          ]
+        }
+      ],
+      "krishonnati_yojana": [
+        {
+          "id": 19,
+          "name": "National Food Security Mission",
+          "abbreviation": "NFSM",
+          "crops_covered": [
+            "Rice",
+            "Wheat",
+            "Pulses",
+            "Coarse cereals (Maize and Barley)",
+            "Nutri-Cereals"
+          ],
+          "coverage": "28 States and 2 UTs (J&K and Ladakh)",
+          "objectives": [
+            "Increasing production through area expansion and productivity enhancement",
+            "Restoring soil fertility and productivity",
+            "Enhancing farm level economy",
+            "Post harvest value addition"
+          ],
+          "millet_initiatives": {
+            "international_year": "2023",
+            "seed_hubs": "25 seed-hubs established",
+            "millet_missions": "13 states",
+            "startups": "More than 500 start-ups",
+            "fpos": "350 FPOs operational"
+          }
+        },
+        {
+          "id": 20,
+          "name": "Sub-Mission on Seed and Planting Material",
+          "abbreviation": "SMSP",
+          "coverage": "Entire seed production chain from nucleus seed to certified seeds",
+          "features": [
+            "Infrastructure creation for seed sector development",
+            "Support to public seed producing organisations",
+            "Dedicated seed bank for natural calamities"
+          ],
+          "sathi_portal": {
+            "launch_date": "19th April, 2023",
+            "purpose": "Seed Authentication, Traceability & Holistic Inventory"
+          },
+          "status": "Now merged with NFSM"
+        },
+        {
+          "id": 21,
+          "name": "National Mission on Edible Oils - Oil Palm",
+          "abbreviation": "NMEO-OP",
+          "launch_year": "2021",
+          "purpose": "Promote oil palm cultivation for making country Aatamnirbhar in edible oils",
+          "special_focus": "North-Eastern States and A&N Islands",
+          "target": {
+            "additional_area": "6.5 lakh ha",
+            "north_eastern_states": "3.28 lakh ha",
+            "rest_of_india": "3.22 lakh ha",
+            "duration": "2021-22 to 2025-26"
+          }
+        },
+        {
+          "id": 22,
+          "name": "Mission for Integrated Development of Horticulture",
+          "abbreviation": "MIDH",
+          "launch_year": "2014-15",
+          "coverage": [
+            "Fruits",
+            "Vegetables",
+            "Root and tuber crops",
+            "Mushrooms",
+            "Spices",
+            "Flowers",
+            "Aromatic plants",
+            "Coconut",
+            "Cashew",
+            "Cocoa",
+            "Bamboo"
+          ],
+          "components": [
+            "Plantation infrastructure development",
+            "New orchards and gardens establishment",
+            "Rejuvenation of old orchards",
+            "Protected cultivation",
+            "Organic farming promotion",
+            "Pollination support through bee keeping",
+            "Horticulture mechanization",
+            "Post-harvest management and marketing infrastructure"
+          ],
+          "achievements": {
+            "additional_area": "12.95 lakh ha (2014-15 to 2023-24)",
+            "nurseries": "872 nurseries established",
+            "rejuvenated_orchards": "1.41 lakh ha",
+            "organic_practices": "52069 ha",
+            "protected_cultivation": "3.07 lakh ha"
+          }
+        },
+        {
+          "id": 23,
+          "name": "National Bamboo Mission",
+          "abbreviation": "NBM",
+          "implementation": "23 States and 1 UT (J&K)",
+          "focus": "Complete value chain development of bamboo sector",
+          "approach": "Cluster approach linking growers with consumers",
+          "achievements": [
+            "367 Bamboo Nurseries established",
+            "212 bamboo Nurseries Accredited",
+            "46000 ha bamboo plantations established",
+            "81 units for bamboo primary processing",
+            "416 units for value addition and product development",
+            "15000 persons capacity building"
+          ],
+          "status": "Now merged with MIDH"
+        },
+        {
+          "id": 24,
+          "name": "Integrated Scheme for Agriculture Marketing",
+          "abbreviation": "ISAM",
+          "purpose": "Support state governments in governing agricultural produce marketing",
+          "components": [
+            "Market structures creation and improvement",
+            "Capacity building",
+            "Market information access"
+          ],
+          "e_nam": {
+            "integration_year": "2017-18",
+            "description": "Pan-India electronic trading portal networking existing APMC mandis",
+            "coverage": "1389 mandis of 23 States and 04 UTs",
+            "registrations": {
+              "farmers": "More than 1.76 Crore",
+              "traders": "2.5 Lakh"
+            }
+          }
+        },
+        {
+          "id": 25,
+          "name": "Mission Organic Value Chain Development for North Eastern Region",
+          "abbreviation": "MOVCDNER",
+          "purpose": "Development of commodity specific, concentrated, certified organic production clusters",
+          "coverage": [
+            "Arunachal Pradesh",
+            "Assam",
+            "Manipur",
+            "Meghalaya",
+            "Mizoram",
+            "Nagaland",
+            "Sikkim",
+            "Tripura"
+          ],
+          "achievements": {
+            "amount_released": "Rs 1035.17 crore (since 2015-16)",
+            "fpos_created": "379 FPO/FPCs",
+            "farmers_covered": "189039 farmers",
+            "area_covered": "172966 ha"
+          }
+        },
+        {
+          "id": 26,
+          "name": "Sub-Mission on Agriculture Extension",
+          "abbreviation": "SMAE",
+          "purpose": "Making extension system farmer driven and accountable",
+          "implementation": "Through Agricultural Technology Management Agency (ATMA) at district level",
+          "digital_initiatives": [
+            {
+              "name": "VISTAAR",
+              "description": "Virtually integrated Systems To Access Agricultural Resources - DPI for Agriculture Extension"
+            },
+            {
+              "name": "Apurva AI",
+              "description": "Capturing farmer innovations - peer to peer learning platform"
+            },
+            {
+              "name": "Wadhwani",
+              "description": "Krishi 24X7 for Realtime News monitoring, Tamil language and image-based cotton pest identification"
+            },
+            {
+              "name": "Kisan Call Centre",
+              "description": "Integration with VISTAAR and other IT applications"
+            },
+            {
+              "name": "RAWE",
+              "description": "Integration of Agri students for behavioral interaction"
+            },
+            {
+              "name": "IMD",
+              "description": "Weather forecast integrated through DAMU"
+            },
+            {
+              "name": "NRLM",
+              "description": "Decentralised Extension Mechanism (Krishi Sakhi, Pashu Sakhi, Matsya Sakhi)"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "Digital Agriculture",
+          "purpose": "Improve National e-Governance Plan in Agriculture (NeGPA)",
+          "goal": "Developing digital public infrastructure for agriculture as open source, open standard and interoperable public good",
+          "features": [
+            "Crop planning and health",
+            "Improved access to farm inputs, credit and insurance",
+            "Crop estimation",
+            "Market intelligence",
+            "Support for Agri Techs industry and start-ups"
+          ],
+          "agristack_layers": [
+            "Core registries",
+            "Base databases",
+            "Farmers Database (ID linked with land records)",
+            "Geo-referencing of plots",
+            "Crop Survey and planning",
+            "Soil Mapping and Fertility",
+            "Unified Farmers Service Interface",
+            "Data Exchange"
+          ]
+        }
+      ]
+    }
+  },
+  "ministerial_info": {
+    "minister": "Shri Arjun Munda",
+    "reply_type": "Written reply in Rajya Sabha"
+  }
+}

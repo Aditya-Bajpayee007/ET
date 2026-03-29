@@ -1,0 +1,9 @@
+.venv
+.env
+venv/
+__pycache__/
+.venv
+database/
+env/
+myenv/
+database

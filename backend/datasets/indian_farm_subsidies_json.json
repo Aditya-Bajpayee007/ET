@@ -1,0 +1,352 @@
+{
+  "government_subsidies_and_tax_relaxations": {
+    "direct_income_support": [
+      {
+        "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+        "type": "Direct Benefit Transfer",
+        "amount": "₹6,000 per year (₹2,000 every 4 months)",
+        "beneficiaries": "11+ crore farmers",
+        "total_disbursed": "₹2.81 lakh crore (as of 2024)",
+        "eligibility": "All landholding farmers (subject to exclusions)",
+        "tax_treatment": "Taxable income",
+        "scheme_code": "PM-KISAN"
+      },
+      {
+        "scheme_name": "PM-KMY (Pradhan Mantri Kisan Maan-Dhan Yojana)",
+        "type": "Pension Subsidy",
+        "government_contribution": "₹55-₹200 per month (matching farmer contribution)",
+        "benefit": "₹3,000 monthly pension after age 60",
+        "enrolled_farmers": "23.38 lakh",
+        "eligibility": "Small and marginal farmers aged 18-40",
+        "scheme_code": "PM-KMY"
+      }
+    ],
+    "tax_exemptions_and_relaxations": [
+      {
+        "exemption_name": "Agricultural Income Tax Exemption",
+        "section": "Section 10(1) of Income Tax Act",
+        "coverage": "Complete exemption on agricultural income",
+        "threshold": "No upper limit for pure agricultural income",
+        "partial_integration": "Applicable if agricultural income > ₹5,000 and other income exists",
+        "applicable_to": "Individuals, HUFs, AOPs, BOIs",
+        "note": "States can impose tax but most don't"
+      },
+      {
+        "exemption_name": "Capital Gains Exemption on Agricultural Land",
+        "section": "Section 54B",
+        "coverage": "Exemption on capital gains from sale of agricultural land",
+        "condition": "Reinvestment in new agricultural land within 2 years",
+        "applicable_to": "Individuals and HUFs only",
+        "time_limit": "Land must be used for agriculture for minimum 2 years"
+      },
+      {
+        "exemption_name": "Compulsory Acquisition Exemption",
+        "section": "Section 10(37)",
+        "coverage": "No capital gains tax on compulsory land acquisition",
+        "applicable_to": "Individuals and HUFs",
+        "condition": "Land compulsorily acquired by government"
+      }
+    ],
+    "input_subsidies": [
+      {
+        "subsidy_name": "Fertilizer Subsidy",
+        "type": "Input Cost Reduction",
+        "budget_allocation": "₹1,75,000 crore (2024-25)",
+        "coverage": "Chemical and organic fertilizers",
+        "delivery_mechanism": "Direct Benefit Transfer to companies",
+        "beneficiaries": "All farmers",
+        "reduction": "40-60% of actual fertilizer cost"
+      },
+      {
+        "subsidy_name": "Seed Subsidy",
+        "type": "Input Cost Reduction",
+        "subsidy_rate": "50-75% of seed cost",
+        "coverage": "High-quality seeds, hybrid varieties",
+        "special_provision": "100% subsidy for SC/ST/small farmers in some states",
+        "implementing_agency": "State Agriculture Departments"
+      },
+      {
+        "subsidy_name": "Power/Electricity Subsidy",
+        "type": "Operational Cost Reduction",
+        "coverage": "Subsidized electricity for irrigation",
+        "subsidy_rate": "50-100% (varies by state)",
+        "budget_impact": "₹70,000+ crore annually (combined center+states)",
+        "beneficiaries": "Farmers with irrigation pumps"
+      }
+    ],
+    "credit_and_interest_subsidies": [
+      {
+        "scheme_name": "Modified Interest Subvention Scheme (MISS)",
+        "type": "Interest Rate Subsidy",
+        "subvention_rate": "3% on loans up to ₹3 lakh",
+        "effective_interest": "4% (from 7%)",
+        "additional_benefit": "2% subvention for post-harvest loans",
+        "budget_allocation": "₹22,600 crore (2024-25)",
+        "coverage": "Short-term crop loans"
+      },
+      {
+        "scheme_name": "Agriculture Infrastructure Fund Interest Subvention",
+        "type": "Infrastructure Loan Subsidy",
+        "subvention_rate": "3% per annum",
+        "fund_size": "₹1 lakh crore",
+        "credit_guarantee": "Up to ₹2 crore per project",
+        "tenure": "Up to 13 years (including moratorium)"
+      }
+    ],
+    "equipment_and_mechanization_subsidies": [
+      {
+        "scheme_name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+        "type": "Equipment Purchase Subsidy",
+        "subsidy_rate_general": "40% of equipment cost",
+        "subsidy_rate_sc_st": "50% of equipment cost",
+        "subsidy_rate_women": "50% of equipment cost",
+        "budget_released": "₹6,748.78 crore (cumulative)",
+        "equipment_distributed": "15,75,719 units",
+        "custom_hiring_centers": "23,472 established"
+      },
+      {
+        "scheme_name": "Solar Pump Subsidy",
+        "type": "Green Energy Subsidy",
+        "central_subsidy": "30% of benchmark cost",
+        "state_subsidy": "30% of benchmark cost",
+        "farmer_contribution": "40% of cost",
+        "scheme": "PM-KUSUM Component B",
+        "target": "20 lakh standalone solar pumps"
+      },
+      {
+        "scheme_name": "Drip/Sprinkler Irrigation Subsidy",
+        "type": "Water Conservation Subsidy",
+        "subsidy_rate_general": "55% of cost",
+        "subsidy_rate_sc_st": "75% of cost",
+        "scheme": "Per Drop More Crop (PDMC)",
+        "implementing_agency": "State governments through PMKSY"
+      }
+    ],
+    "insurance_subsidies": [
+      {
+        "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+        "type": "Crop Insurance Premium Subsidy",
+        "farmer_premium_kharif": "2% of sum insured",
+        "farmer_premium_rabi": "1.5% of sum insured",
+        "farmer_premium_annual": "5% of sum insured",
+        "government_subsidy": "Balance premium (can be 85-95%)",
+        "farmers_insured": "5.55 crore applications since 2016",
+        "claims_paid": "₹1,50,589 crore"
+      },
+      {
+        "scheme_name": "Restructured Weather Based Crop Insurance Scheme (RWBCIS)",
+        "type": "Weather Insurance Subsidy",
+        "premium_subsidy": "Same as PMFBY",
+        "coverage": "Weather parameters affecting crop yield",
+        "payout": "Automatic based on weather data"
+      }
+    ],
+    "infrastructure_subsidies": [
+      {
+        "scheme_name": "Rural Warehousing Subsidy",
+        "type": "Storage Infrastructure Subsidy",
+        "subsidy_rate": "25-33% of project cost",
+        "maximum_subsidy": "₹3 crore per project",
+        "implementing_agency": "NABARD, CWC, State Warehousing Corporations"
+      },
+      {
+        "scheme_name": "Cold Storage/Pack House Subsidy",
+        "type": "Post-harvest Infrastructure",
+        "subsidy_rate_general": "35% of project cost",
+        "subsidy_rate_sc_st": "50% of project cost",
+        "subsidy_rate_northeast": "50% of project cost",
+        "scheme": "Mission for Integrated Development of Horticulture (MIDH)"
+      },
+      {
+        "scheme_name": "Farm Pond Construction Subsidy",
+        "type": "Water Conservation Infrastructure",
+        "subsidy_rate": "100% for small/marginal farmers",
+        "subsidy_rate_others": "75% of cost",
+        "maximum_subsidy": "₹1 lakh per pond",
+        "scheme": "PMKSY - Har Khet Ko Pani"
+      }
+    ],
+    "organic_and_sustainable_farming_subsidies": [
+      {
+        "scheme_name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+        "type": "Organic Farming Subsidy",
+        "total_assistance": "₹31,500 per hectare over 3 years",
+        "direct_benefit": "₹15,000 per hectare to farmers",
+        "cluster_size": "20 hectares minimum",
+        "coverage": "Organic inputs, certification, marketing support"
+      },
+      {
+        "scheme_name": "National Mission on Natural Farming (NMNF)",
+        "type": "Chemical-free Farming Subsidy",
+        "assistance": "₹15,000-20,000 per hectare",
+        "coverage": "Training, inputs, certification",
+        "target": "1 crore farmers by 2025-26"
+      }
+    ],
+    "market_support_subsidies": [
+      {
+        "scheme_name": "Market Intervention Scheme (MIS)",
+        "type": "Price Support Subsidy",
+        "coverage": "Procurement above MSP for perishables",
+        "funding": "50:50 between Center and State",
+        "crops_covered": "Horticultural and other perishable commodities"
+      },
+      {
+        "scheme_name": "Price Support Scheme (PSS)",
+        "type": "MSP Implementation Subsidy",
+        "coverage": "Oilseeds and pulses procurement at MSP",
+        "implementing_agencies": "NAFED, FCI, designated State agencies",
+        "compensation": "Full reimbursement of losses to agencies"
+      }
+    ],
+    "export_subsidies": [
+      {
+        "scheme_name": "Transport and Marketing Assistance (TMA)",
+        "type": "Export Promotion Subsidy",
+        "assistance": "₹2-15 per kg depending on product",
+        "coverage": "Fruits, vegetables, processed foods",
+        "implementing_agency": "APEDA, Marine Products Export Development Authority"
+      },
+      {
+        "scheme_name": "Interest Subvention on Export Credit",
+        "type": "Export Finance Subsidy",
+        "subvention": "2-3% on export credit",
+        "tenure": "Up to 180 days from shipment",
+        "eligible_products": "Agricultural and processed food products"
+      }
+    ],
+    "state_specific_subsidies": [
+      {
+        "state": "Tamil Nadu",
+        "subsidies": [
+          {
+            "scheme": "Electric Motor Pumpset Subsidy",
+            "amount": "₹10,000 or 50% cost, whichever is less"
+          },
+          {
+            "scheme": "Solar Fencing Subsidy",
+            "amount": "40% of total cost"
+          },
+          {
+            "scheme": "Chief Minister's Solar Pump Scheme",
+            "subsidy": "70%",
+            "farmer_contribution": "30%"
+          }
+        ]
+      },
+      {
+        "note": "Each state has additional subsidies for farm implements, seeds, and infrastructure"
+      }
+    ],
+    "allied_activity_subsidies": [
+      {
+        "activity": "Dairy Development",
+        "subsidy_rate": "25-33% of project cost",
+        "maximum_subsidy": "₹40 lakh for integrated dairy projects",
+        "scheme": "National Programme for Dairy Development (NPDD)"
+      },
+      {
+        "activity": "Poultry Farming",
+        "subsidy_rate": "25% of project cost (general), 35% (SC/ST)",
+        "maximum_subsidy": "₹7.50 lakh",
+        "scheme": "Poultry Venture Capital Fund"
+      },
+      {
+        "activity": "Fisheries Development",
+        "subsidy_rate": "40-60% of unit cost",
+        "maximum_subsidy": "₹20 lakh",
+        "scheme": "Pradhan Mantri Matsya Sampada Yojana (PMMSY)"
+      },
+      {
+        "activity": "Beekeeping",
+        "subsidy_rate": "50-70% of unit cost",
+        "maximum_subsidy": "₹2 lakh per beneficiary",
+        "scheme": "National Beekeeping and Honey Mission (NBHM)"
+      }
+    ],
+    "special_category_subsidies": [
+      {
+        "category": "Tribal Farmers",
+        "additional_subsidy": "10-15% extra on all schemes",
+        "special_schemes": "Tribal Sub Plan (TSP) allocations"
+      },
+      {
+        "category": "Women Farmers",
+        "additional_subsidy": "5-10% extra on equipment",
+        "priority": "Higher priority in scheme selection"
+      },
+      {
+        "category": "Young Farmers",
+        "special_scheme": "Yuva Sahakar Scheme",
+        "assistance": "₹15 lakh per FPO",
+        "age_limit": "Up to 45 years"
+      }
+    ],
+    "disaster_relief_subsidies": [
+      {
+        "scheme_name": "State Disaster Response Fund (SDRF)",
+        "type": "Crop Loss Compensation",
+        "compensation": "₹6,800-13,500 per hectare",
+        "coverage": "Natural calamity affected farmers",
+        "funding_ratio": "75:25 (Center:State) for general states"
+      },
+      {
+        "scheme_name": "National Disaster Response Fund (NDRF)",
+        "type": "Severe Disaster Relief",
+        "compensation": "Enhanced rates for severe calamities",
+        "additional_benefits": "Input subsidies, livestock compensation"
+      }
+    ],
+    "research_and_extension_subsidies": [
+      {
+        "scheme_name": "Krishi Vigyan Kendra (KVK) Support",
+        "type": "Extension Service Subsidy",
+        "funding": "100% by government",
+        "services": "Free soil testing, training, demonstrations"
+      },
+      {
+        "scheme_name": "Farmer Producer Organization (FPO) Promotion",
+        "type": "Institutional Development Subsidy",
+        "financial_assistance": "₹18 lakh per FPO over 3 years",
+        "equity_grant": "₹2,000 per farmer member (max ₹15 lakh)",
+        "credit_guarantee": "Up to ₹2 crore per FPO"
+      }
+    ],
+    "digital_and_technology_subsidies": [
+      {
+        "scheme_name": "Digital Agriculture Mission",
+        "type": "Technology Adoption Subsidy",
+        "coverage": "Precision farming tools, drones, sensors",
+        "subsidy_rate": "40-50% of equipment cost"
+      },
+      {
+        "scheme_name": "Soil Health Card Subsidy",
+        "type": "Testing Service Subsidy",
+        "benefit": "Free soil testing worth ₹200-500 per sample",
+        "frequency": "Every 3 years",
+        "additional_benefit": "Free fertilizer recommendations"
+      }
+    ]
+  },
+  "subsidy_statistics_2024": {
+    "total_agriculture_subsidy_budget": "₹2,87,248 crore",
+    "fertilizer_subsidy": "₹1,75,000 crore",
+    "interest_subvention": "₹22,600 crore",
+    "crop_insurance_subsidy": "₹13,625 crore",
+    "pm_kisan_allocation": "₹60,000 crore",
+    "beneficiary_coverage": "70+ crore farmers (various schemes)"
+  },
+  "delivery_mechanisms": {
+    "direct_benefit_transfer": "JAM Trinity (Jan Dhan-Aadhaar-Mobile)",
+    "subsidy_portability": "Aadhaar-based authentication",
+    "real_time_monitoring": "PFMS (Public Financial Management System)",
+    "grievance_redressal": "Kisan Call Centre (1800-180-1551)"
+  },
+  "key_features": {
+    "aadhaar_linkage": "Mandatory for most subsidies",
+    "bank_account_requirement": "For DBT schemes",
+    "land_record_linkage": "For land-based subsidies",
+    "no_income_limit": "For most agricultural subsidies",
+    "immediate_effect": "Most subsidies are back-ended"
+  }
+}
