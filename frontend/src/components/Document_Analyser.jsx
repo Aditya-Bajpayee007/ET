@@ -196,7 +196,7 @@ const DocumentAnalyser = () => {
     setError("");
 
     try {
-      const API_KEY = "AIzaSyDMTLscgVrog-T7IqwfWVXaMH-YSAg5KkE";
+      const API_KEY = "YOUR_API_KEY";
       const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
 
       let requestBody;

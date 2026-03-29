@@ -7,7 +7,7 @@ class GeminiTranslationService {
 	constructor() {
 		// API Key - can be set via environment variable or directly
 		// For production, use import.meta.env.VITE_GEMINI_API_KEY
-		this.apiKey = import.meta.env.VITE_GEMINI_API_KEY || "AIzaSyBbOOy3bQB-5VJm2yXd5JtvAoWL7CRI5j0";
+		this.apiKey = import.meta.env.VITE_GEMINI_API_KEY || "YOUR_GEMINI_API_KEY";
 		this.modelName = "gemini-2.0-flash";
 		// Construct base URL - the API key should be in the query parameter
 		this.baseURL = `https://generativelanguage.googleapis.com/v1beta/models/${this.modelName}:generateContent`;

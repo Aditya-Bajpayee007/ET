@@ -53,7 +53,7 @@ const ICONS = {
 // --- 1. Main App Component (Dashboard) ---
 export default function App() {
 	// API Key is hard-coded as requested.
-	const API_KEY = "AIzaSyAFMA9U_Kg-TNRiwZStsUZ04iLTRTJFxCM";
+	const API_KEY = "YOUR_GEMINI_API_KEY"; // <-- REPLACE with your actual API key
 	const MODEL_NAME = "gemini-2.5-flash-preview-09-2025";
 	const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${API_KEY}`;
 
